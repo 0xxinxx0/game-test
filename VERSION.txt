@@ -1,0 +1,4 @@
+Orbital Survivor — PWA package 1.0.4
+Game build: responsive wide hangar layout + restored missions/settings/achievements menus + 24-sector campaign
+Orientation: landscape
+Offline cache: enabled (cache v1-0-4)
